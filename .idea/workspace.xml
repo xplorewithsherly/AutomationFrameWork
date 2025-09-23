@@ -5,26 +5,53 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9512d270-b828-4ef1-ba8d-360b437fb82d" name="Changes" comment="updated on 16:00, 19/06/25 by Pranay Kotagiri">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/chromedriver.exe" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/Screenshot1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/Screenshot2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/NonPrimitiveDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/PrimitiveTypesDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_01.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_02.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/variablesDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/secondClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Test Results - C__Users_prana_IdeaProjects_AutomationFrameWork_testng_xml.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_011.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0110.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0111.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0112.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0113.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0114.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0115.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0116.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0117.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0118.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0119.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_012.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0120.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0121.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0122.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0123.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0124.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0125.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0126.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0127.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0128.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0129.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_013.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0130.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_0131.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_014.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_015.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_016.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_017.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_018.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenshots/introScnsht_019.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_03.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/Screenshot1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenshots/Screenshot2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_01.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_01.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_02.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_02.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="ExportTestResults" outputFolder="$PROJECT_DIR$" openResultsInEditor="true" userTempatePath="" />
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
@@ -69,7 +96,7 @@
       <recent name="JavaTrainings" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.C:/Users/prana/IdeaProjects/AutomationFrameWork/testng.xml">
+  <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.Main" />
       <module name="FrameWork" />
@@ -157,7 +184,21 @@
       <option name="project" value="LOCAL" />
       <updated>1750329169420</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="updated on 16:00, 19/06/25 by Pranay Kotagiri">
+      <created>1758647833621</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1758647833621</updated>
+    </task>
+    <task id="LOCAL-00004" summary="updated on 16:00, 19/06/25 by Pranay Kotagiri">
+      <created>1758647951167</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1758647951167</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -170,13 +211,23 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_01.java</url>
-          <line>57</line>
+          <line>59</line>
           <option name="timeStamp" value="10" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_01.java</url>
           <line>21</line>
           <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_02.java</url>
+          <line>36</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_03.java</url>
+          <line>42</line>
+          <option name="timeStamp" value="23" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

@@ -1,16 +1,15 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
 
-<suite name="MySuite" parallel="classes" thread-count="2">
+<suite name="MySuite" parallel= "false" thread-count="1">
     <test name="Sample Test">
         <classes>
-            <class name="JavaTrainings.introduction_01"/>
-            <class name="JavaTrainings.introduction_02"/>
+            <class name="JavaTrainings.introduction_03"/>
         </classes>
     </test>
-    <test name="Sample Test2">
-        <classes>
-            <class name="JavaTrainings.introduction_02"/>
+<!--    <test name="Sample Test2">-->
+<!--        <classes>-->
+<!--            <class name="JavaTrainings.introduction_02"/>-->
 
-        </classes>
-    </test>
+<!--        </classes>-->
+<!--    </test>-->
 </suite>

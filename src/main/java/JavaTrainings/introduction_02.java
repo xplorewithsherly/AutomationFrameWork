@@ -1,5 +1,6 @@
 package JavaTrainings;
 
+import com.aventstack.extentreports.model.Report;
 import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.*;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -20,30 +21,29 @@ public class introduction_02 {
         // Launch Chrome browser
 
         // Open applicATION
-        driver.get("https://www.selenium.dev/");
+        driver.get("https://www.amazon.in/");
         //maximixe window
         driver.manage().window().maximize();
 
     }
     @Test
     public void test() throws InterruptedException, IOException {
-        driver.findElement(By.xpath("//button[@class='DocSearch DocSearch-Button']")).sendKeys("Selenium IDE" + Keys.ENTER);
-        Thread.sleep(10000);
-        driver.findElement(By.xpath("//input[@class='DocSearch-Input']")).click();
-        driver.findElement(By.xpath("//input[@class='DocSearch-Input']")).sendKeys(Keys.ENTER);
 
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
-        //highlighting
-//        JavascriptExecutor js = (JavascriptExecutor ) driver;
-//        js.executeScript("arguments[0].style.border='3px solid red'","//div[@class='lead']");
+String LoginNum = "";
 
-        //Screenshot
-        File src = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-        File dest = new File("C:\\Users\\prana\\IdeaProjects\\AutomationFrameWork\\screenshots\\Screenshot2.png");
-        FileUtils.copyFile(src,dest);
+        driver.findElement(By.xpath("//span[text()='Hello, sign in']")).click();
+        driver.findElement(By.id("ap_email_login")).sendKeys(LoginNum);
+        driver.findElement(By.id("continue-announce")).click();
+        driver.findElement(By.xpath("//input[@name='password']")).sendKeys("");
 
-        String text = driver.findElement(By.xpath("//div[@class='lead']")).getText();
-        System.out.println(text);
+
+
+        driver.findElement(By.id("nav-link-accountList")).click();
+        String T = driver.findElement(By.className("yohtmlc-shipment-status-primaryText")).getText();
+        System.out.println(T);
+
+
+
     }
     @AfterClass
     public void exit(){
