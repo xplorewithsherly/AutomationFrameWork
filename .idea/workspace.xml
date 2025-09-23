@@ -4,22 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9512d270-b828-4ef1-ba8d-360b437fb82d" name="Changes" comment="updated on 16:00, 19/06/25 by Pranay Kotagiri">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/chromedriver.exe" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/Screenshot1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/screenshots/Screenshot2.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/NonPrimitiveDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/PrimitiveTypesDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_01.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/introduction_02.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/notes.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/JavaTrainings/variablesDemo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/secondClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/test.java" afterDir="false" />
-    </list>
+    <list default="true" id="9512d270-b828-4ef1-ba8d-360b437fb82d" name="Changes" comment="updated on 16:00, 19/06/25 by Pranay Kotagiri" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -157,7 +142,14 @@
       <option name="project" value="LOCAL" />
       <updated>1750329169420</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="updated on 16:00, 19/06/25 by Pranay Kotagiri">
+      <created>1758647833621</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1758647833621</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
